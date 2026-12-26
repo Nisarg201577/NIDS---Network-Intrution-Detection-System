@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+pyarrow
+scapy
+# tensorflow   <- only needed if NeuralNet_MLP is one of your best-3 models
